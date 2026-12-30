@@ -15,3 +15,5 @@ To run the unit tests:
 ```bash
 swift test
 ```
+# Disclaimer
+Like pretty much all modern software, this was vibe coded (primarily by Gemini Neon and Helium). 
