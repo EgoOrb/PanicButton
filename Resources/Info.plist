@@ -8,6 +8,8 @@
     <string>PanicButton</string>
     <key>CFBundleExecutable</key>
     <string>PanicButton</string>
+    <key>CFBundleIconFile</key>
+    <string>AppIcon</string>
     <key>CFBundleIdentifier</key>
     <string>com.panicbutton.app</string>
     <key>CFBundleInfoDictionaryVersion</key>
